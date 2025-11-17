@@ -1,0 +1,336 @@
+/* Màu sắc Pallet:
+   - Primary: #0077B6 (Deep Blue)
+   - Accent: #FCA311 (Vibrant Orange)
+   - Background Light: #F0F8FF (Light Blue/Sky)
+   - Text Dark: #14213d
+*/
+
+/* Thiết lập chung & Font chữ hiện đại */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #14213d; /* Text Dark */
+    background-color: #f4f4f4;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    color: #0077B6; /* Deep Blue */
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.2em;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Thêm đường kẻ trang trí dưới tiêu đề h2 */
+h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background-color: #FCA311; /* Vibrant Orange */
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.section:nth-child(even) {
+    background-color: #F0F8FF; /* Light Blue Background */
+}
+
+/* 1. Header (Hero Section) - Thiết kế ấn tượng */
+.hero-section {
+    background: linear-gradient(135deg, #0077B6, #005A8D);
+    color: white;
+    padding: 100px 5% 180px;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%); /* Tạo hình dạng sóng/chéo độc đáo */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin-left: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s, border-bottom 0.3s;
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover {
+    color: #FCA311; /* Orange on hover */
+    border-bottom: 2px solid #FCA311;
+}
+
+.hero-content h1 {
+    font-size: 3.8em;
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #FCA311; /* Vibrant Orange */
+    color: #14213d;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 30px; /* Bo tròn hoàn toàn */
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 5px 15px rgba(252, 163, 17, 0.4);
+}
+
+.cta-button:hover {
+    background-color: #e69500;
+    transform: translateY(-3px);
+}
+
+/* 2. Section 1: Định Nghĩa - Hiệu ứng hình khối */
+.definition-section {
+    background-color: #fff;
+    padding-top: 100px;
+}
+
+.summary {
+    font-size: 1.4em;
+    margin-bottom: 50px;
+    font-style: italic;
+    color: #0077B6;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Đổ bóng mềm mại hơn */
+    width: calc(25% - 30px);
+    min-width: 220px;
+    text-align: center; /* Căn giữa nội dung thẻ */
+    border-bottom: 5px solid #FCA311; /* Đường viền dưới màu cam */
+    transition: transform 0.3s;
+}
+
+.feature-card h3 {
+    font-size: 1.2em;
+    margin-top: 0;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px) scale(1.03); /* Hiệu ứng nổi */
+    border-bottom-color: #0077B6; /* Đổi màu khi hover */
+}
+
+/* 3. Section 2: Các Loại Hình Nền tảng Phổ biến - Thiết kế so sánh */
+.platform-types-section {
+    background-color: #F0F8FF;
+}
+
+.types-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.platform-card {
+    padding: 40px;
+    border-radius: 15px;
+    flex: 1;
+    max-width: 450px;
+    text-align: left;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #0077B6;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.platform-card:nth-child(2) {
+    border-top-color: #FCA311;
+}
+
+.platform-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.platform-card h3 {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.examples {
+    font-style: italic;
+    color: #495057;
+    margin-top: 20px;
+    border-top: 1px solid #dee2e6;
+    padding-top: 15px;
+    font-size: 0.95em;
+}
+
+/* 4. Section 3: Các Mô hình Học tập Hiện đại - Thiết kế quy trình */
+.models-section {
+    background-color: #fff;
+}
+
+.models-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.model-card {
+    padding: 40px;
+    background-color: #F0F8FF; /* Nền xanh nhạt */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+    border: 1px solid #cceeff;
+}
+
+.model-card h3 {
+    border-bottom: 3px solid #0077B6;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.flipped-card h3 {
+    border-bottom-color: #FCA311;
+}
+
+.process {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+    font-weight: bold;
+    color: #0077B6;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.arrow {
+    margin: 0 15px;
+    font-size: 1.5em;
+    color: #FCA311; /* Mũi tên màu cam */
+}
+
+/* 5. Footer - Chân trang tối giản */
+.footer {
+    background-color: #14213d; /* Màu tối */
+    color: #f4f4f4;
+    text-align: center;
+    padding: 30px 5%;
+    font-size: 0.9em;
+}
+
+.footer a {
+    color: #FCA311;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+/* Responsive cơ bản */
+@media (max-width: 1024px) {
+    .feature-card {
+        width: calc(50% - 30px); /* 2 card/hàng trên tablet */
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+    .navbar {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+    .nav-links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .nav-links li {
+        margin: 5px 15px;
+    }
+    .features-grid, .types-container, .models-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .feature-card, .platform-card, .model-card {
+        width: 100%;
+        max-width: none;
+    }
+    .process {
+        flex-direction: column;
+        text-align: center;
+    }
+    .arrow {
+        transform: rotate(90deg);
+        margin: 10px 0;
+    }
+}
